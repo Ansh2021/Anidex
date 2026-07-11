@@ -9,28 +9,28 @@ const Navbar = () => {
 
         <Link
           href="/"
-          className="text-gray-300 hover:text-white transition-colors"
+          className="text-gray-300  hover:text-white transition-colors"
         >
           About
         </Link>
 
         <Link
           href="/List"
-          className="text-gray-300 hover:text-white transition-colors"
+          className="text-gray-300  hover:text-white transition-colors"
         >
           Species List
         </Link>
 
         <Link
           href="/Identifier"
-          className="text-gray-300 hover:text-white transition-colors"
+          className="text-gray-300  hover:text-white transition-colors"
         >
           Identify
         </Link>
 
         <Link
           href="/News"
-          className="text-gray-300 hover:text-white transition-colors"
+          className="text-gray-300  hover:text-white transition-colors"
         >
           News
         </Link>
