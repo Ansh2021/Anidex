@@ -1,8 +1,9 @@
-import React from "react";
+"use client";
+
 import { FaYoutube, FaGithub, FaInstagram, FaEnvelope } from "react-icons/fa";
 import Link from "next/link";
 
-const page = () => {
+export default function Socials() {
   return (
     <div className="min-h-screen flex items-center justify-center">
       <div className="space-y-3 max-w-3xl">
@@ -51,6 +52,4 @@ const page = () => {
       </div>
     </div>
   );
-};
-
-export default page;
+}

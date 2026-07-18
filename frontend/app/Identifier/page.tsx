@@ -1,6 +1,9 @@
+"use client";
+
+import Image from "next/image";
 import React from "react";
 
-const page = () => {
+export default function Identifier() {
   return (
     <div className="min-h-screen flex items-center justify-center">
       <div className="space-y-3 max-w-3xl">
@@ -10,6 +13,4 @@ const page = () => {
       </div>
     </div>
   );
-};
-
-export default page;
+}

@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 
 export function ListPage() {
   return (
-    <Link href="/List">
+    <Link href="/list">
       <Button>
         Explore! <ArrowRight className="ml-2 h-4 w-4" />
       </Button>
@@ -14,7 +14,7 @@ export function ListPage() {
 
 export function NewsPage() {
   return (
-    <Link href="/News">
+    <Link href="/news">
       <Button>
         Learn! <ArrowRight className="ml-2 h-4 w-4" />
       </Button>
@@ -24,7 +24,7 @@ export function NewsPage() {
 
 export function IdentifierPage() {
   return (
-    <Link href="/Identifier">
+    <Link href="/identifier">
       <Button>
         Discover! <ArrowRight className="ml-2 h-4 w-4" />
       </Button>
@@ -34,7 +34,7 @@ export function IdentifierPage() {
 
 export function SocialsPage() {
   return (
-    <Link href="/Socials">
+    <Link href="/socials">
       <Button>
         Connect! <ArrowRight className="ml-2 h-4 w-4" />
       </Button>

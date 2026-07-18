@@ -1,6 +1,8 @@
+"use client";
+
 import React from "react";
 
-const page = () => {
+export default function List() {
   return (
     <div className="min-h-screen flex items-center justify-center">
       <div className="space-y-3 max-w-3xl">
@@ -8,6 +10,4 @@ const page = () => {
       </div>
     </div>
   );
-};
-
-export default page;
+}
